@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "ClipBridge - local-first clipboard bridge"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "ClipBridge main ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "ClipBridge"
+    },
+    {
+      "name": "internet_permission_reason",
+      "value": "用于局域网剪贴板桥接通信"
+    },
+    {
+      "name": "network_permission_reason",
+      "value": "用于检测局域网连接状态"
+    },
+    {
+      "name": "camera_permission_reason",
+      "value": "用于扫描Windows端的配对二维码"
+    },
+    {
+      "name": "background_permission_reason",
+      "value": "用于在后台保持剪贴板桥接服务运行"
+    }
+  ]
+}

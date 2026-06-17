@@ -1,0 +1,23 @@
+# Build outputs
+build/
+**/build/
+.cxx/
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules
+node_modules/
+oh_modules/
+
+# Logs
+*.log
+.hvigor/
+
+# Local config (contains sensitive signing info)
+local.properties
