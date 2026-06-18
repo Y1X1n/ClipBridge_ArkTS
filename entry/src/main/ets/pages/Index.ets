@@ -18,6 +18,7 @@ import { HistoryList } from '../components/HistoryList';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { mediaquery } from '@kit.ArkUI';
 import { promptAction } from '@kit.ArkUI';
+import { common, Want } from '@kit.AbilityKit';
 
 const DOMAIN: number = 0x0001;
 const TAG: string = 'Index';
@@ -225,7 +226,16 @@ struct Index {
       .padding(14)
       .backgroundColor('#161B22')
       .borderRadius(10)
-      .border({ width: 1, color: '#30363D' });
+      .border({ width: 1, color: '#30363D' })
+      .onClick(() => {
+        let ctx: common.UIAbilityContext = getContext(this) as common.UIAbilityContext;
+        let want: Want = {
+          action: 'ohos.want.action.viewData',
+          entities: ['entity.system.browser'],
+          uri: this.t.githubLinkUrl
+        };
+        ctx.startAbility(want);
+      });
 
       Text('© 2026 ClipBridge · Made with ArkTS')
         .fontSize(10)

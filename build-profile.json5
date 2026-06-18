@@ -1,12 +1,26 @@
 {
   "app": {
-    "signingConfigs": [],
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "C:/Users/yixin/clipbridge-release.p12",
+          "storePassword": "00000032C523CC6B2D7D30AB470DB47949282611772D1451B89F31816E802AB684284017C1E2370AA9A59EEF912701D3A2581064E068148E1906A1B6715688A9197E",
+          "keyAlias": "clipbridge",
+          "keyPassword": "00000032A6A49EA04AD80C81B830A478598C993281A622A4E2EAF4CF9E1730D9637EE7193CE4A1D1CC9F6E0CC1577E6C443A4E91FE3067910A6206D1E4C64F70992E",
+          "signAlg": "SHA256withECDSA",
+          "profile": "C:/Users/yixin/Downloads/rlsRelease.p7b",
+          "certpath": "C:/Users/yixin/Downloads/cbrls.cer"
+        }
+      }
+    ],
     "products": [
       {
         "name": "default",
         "signingConfig": "default",
-        "targetSdkVersion": "6.1.1(24)",
-        "compatibleSdkVersion": "6.1.1(24)",
+        "targetSdkVersion": "6.0.2(22)",
+        "compatibleSdkVersion": "6.0.2(22)",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "strictMode": {

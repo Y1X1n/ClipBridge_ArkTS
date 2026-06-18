@@ -122,7 +122,7 @@ const zh: AppTextMap = {
   pcDownloadTitle: 'Windows 桌面端',
   pcDownloadDesc: '前往 GitHub 下载 Windows 版 ClipBridge',
   githubLinkLabel: 'GitHub',
-  githubLinkUrl: 'github.com/Y1X1n/ClipBridge'
+  githubLinkUrl: 'https://github.com/Y1X1n/ClipBridge/releases/download/v0.3.0/clipbridge.exe'
 };
 
 const en: AppTextMap = {
@@ -183,7 +183,7 @@ const en: AppTextMap = {
   pcDownloadTitle: 'Windows Desktop',
   pcDownloadDesc: 'Download ClipBridge for Windows on GitHub',
   githubLinkLabel: 'GitHub',
-  githubLinkUrl: 'github.com/Y1X1n/ClipBridge'
+  githubLinkUrl: 'https://github.com/Y1X1n/ClipBridge/releases/download/v0.3.0/clipbridge.exe'
 };
 
 export class AppText {
